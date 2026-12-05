@@ -1,0 +1,20 @@
+// Подпись release-сборки из переменных окружения (их задаёт build.yml из секретов)
+allprojects {
+    afterEvaluate { p ->
+        if (p.plugins.hasPlugin('com.android.application') && System.getenv('KEYSTORE_FILE')) {
+            p.android {
+                signingConfigs {
+                    release {
+                        storeFile file(System.getenv('KEYSTORE_FILE'))
+                        storePassword System.getenv('KEYSTORE_PASSWORD')
+                        keyAlias System.getenv('KEY_ALIAS')
+                        keyPassword System.getenv('KEY_PASSWORD')
+                    }
+                }
+                buildTypes {
+                    release { signingConfig signingConfigs.release }
+                }
+            }
+        }
+    }
+}

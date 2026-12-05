@@ -1,0 +1,8 @@
+{
+  "appId": "online.kristiman.townielife",
+  "appName": "Townie Life",
+  "webDir": "dist",
+  "backgroundColor": "#101322",
+  "server": { "androidScheme": "https" },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}

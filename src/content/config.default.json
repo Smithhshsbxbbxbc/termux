@@ -1,0 +1,232 @@
+{
+  "version": 2,
+  "maintenance": false,
+  "message": "",
+  "min_app_version": "0.1.0",
+  "store_url": "",
+  "ads": { "enabled": false, "provider": "yandex" },
+
+  "app": {
+    "titleMain": "TOWNIE",
+    "titleSub": "LIFE",
+    "subtitle": "СИМУЛЯТОР ЖИЗНИ",
+    "nickMin": 3,
+    "nickMax": 20
+  },
+
+  "theme": {
+    "font": "Montserrat, 'Segoe UI', Roboto, Arial, sans-serif",
+    "accent": "#e5320d",
+    "accentHover": "#f23d16",
+    "accentBorder": "#ff6a4a",
+    "glass": "rgba(20,22,34,0.62)",
+    "glassBorder": "rgba(255,255,255,0.2)",
+    "cardBg": "#191b2b",
+    "text": "#ffffff",
+    "muted": "#c9cadb",
+    "pageBg": "#101322",
+    "menuBgTop": "#2a3560",
+    "menuBgMid": "#7a4a7e",
+    "menuBgBottom": "#f08a5d",
+    "radius": 8
+  },
+
+  "menu": {
+    "background": "bg.jpg",
+    "showNick": true,
+    "showInfo": true,
+    "showSettings": true,
+    "showSocial": true,
+    "banner": ""
+  },
+
+  "social": [
+    { "icon": "telegram", "label": "Telegram", "url": "https://t.me/", "text": "" },
+    { "icon": "discord", "label": "Discord", "url": "https://discord.com/", "text": "" },
+    { "icon": "text", "label": "VK", "url": "https://vk.com/", "text": "VK" }
+  ],
+
+  "about": {
+    "title": "Об игре",
+    "paragraphs": [
+      "Большой город, где у каждого здания есть вход, а у каждой работы свой характер. Ходи пешком или води машину, зарабатывай, трать и расти.",
+      "Игра в разработке."
+    ]
+  },
+
+  "texts": {
+    "loading": "Загрузка города…",
+    "loadingGame": "Загрузка города",
+    "play": "Играть",
+    "continueDay": "Продолжить · день {day}",
+    "continue": "Продолжить",
+    "settings": "Настройки",
+    "settingsTitle": "Настройки",
+    "done": "Готово",
+    "close": "Закрыть",
+    "nickPlaceholder": "Введите ник",
+    "nickError": "Ник от {min} символов",
+    "maintenance": "Технические работы. Загляни позже.",
+    "update": "Доступна новая версия игры. Обнови её в RuStore.",
+    "updateButton": "Обновить",
+    "toMenu": "В меню",
+    "startFailed": "Не удалось запустить игру. Попробуй ещё раз.",
+    "pause": "Пауза",
+    "resume": "Продолжить",
+    "run": "Бег",
+    "jump": "Прыжок",
+    "fps": "{n} FPS",
+    "money": "{money} ₽",
+    "clock": "День {day} · {time}",
+    "settingMusic": "Музыка",
+    "settingSfx": "Звуки",
+    "settingGfx": "Графика",
+    "settingGfxHint": "Ниже качество, выше FPS",
+    "gfxLow": "Низкая",
+    "gfxMid": "Средняя",
+    "gfxHigh": "Высокая",
+    "settingSens": "Чувствительность камеры",
+    "settingShadows": "Тени",
+    "settingShadowsHint": "Заметно нагружают телефон",
+    "settingVibe": "Вибрация",
+    "settingFps": "Показывать FPS"
+  },
+
+  "tips": [
+    "Двери открываются у каждого здания.",
+    "Выспись: усталость снижает заработок.",
+    "Копи на квартиру, аренда дорожает.",
+    "Ночью магазины закрыты.",
+    "Курьеру нужна быстрая машина."
+  ],
+
+  "settings": {
+    "defaults": { "music": 70, "sfx": 80, "gfx": "mid", "sens": 50, "shadows": false, "vibe": true, "fps": false },
+    "show": { "music": true, "sfx": true, "gfx": true, "sens": true, "shadows": true, "vibe": true, "fps": true }
+  },
+
+  "features": { "run": true, "jump": true, "shadows": true, "fpsCounter": true },
+
+  "graphics": {
+    "presets": {
+      "low":  { "pixelRatio": 1,   "antialias": false, "fogFar": 120, "shadows": false, "shadowMapSize": 1024 },
+      "mid":  { "pixelRatio": 1.5, "antialias": false, "fogFar": 190, "shadows": true,  "shadowMapSize": 1024 },
+      "high": { "pixelRatio": 2,   "antialias": true,  "fogFar": 260, "shadows": true,  "shadowMapSize": 2048 }
+    }
+  },
+
+  "lighting": {
+    "skyColor": "#8ec5ff",
+    "hemiSky": "#dcebff",
+    "hemiGround": "#6a7a55",
+    "hemiIntensity": 0.95,
+    "sunColor": "#ffffff",
+    "sunIntensity": 1,
+    "sunOffset": { "x": 60, "y": 90, "z": 40 },
+    "fogNearRatio": 0.35
+  },
+
+  "time": {
+    "enabled": true,
+    "dayLengthMinutes": 24,
+    "startHour": 9,
+    "keyframes": [
+      { "h": 0,    "sky": "#0a1030", "sun": 0.05, "hemi": 0.28 },
+      { "h": 5,    "sky": "#1b2347", "sun": 0.08, "hemi": 0.32 },
+      { "h": 6.5,  "sky": "#f0a070", "sun": 0.5,  "hemi": 0.6 },
+      { "h": 9,    "sky": "#8ec5ff", "sun": 1,    "hemi": 1 },
+      { "h": 17,   "sky": "#8ec5ff", "sun": 1,    "hemi": 1 },
+      { "h": 19,   "sky": "#f08a5d", "sun": 0.5,  "hemi": 0.6 },
+      { "h": 21,   "sky": "#141a3a", "sun": 0.08, "hemi": 0.32 }
+    ]
+  },
+
+  "world": {
+    "seed": 12345,
+    "blocks": 4,
+    "blockSize": 40,
+    "streetWidth": 12,
+    "curbHeight": 0.15,
+    "floorHeight": 3.2,
+    "layout": { "centerRadius": 0.8, "industry": true, "park": true, "emptyLotChance": 0.15 },
+    "buildings": {
+      "center": { "minFloors": 6, "maxFloors": 13 },
+      "home": { "minFloors": 2, "maxFloors": 5 },
+      "industry": { "bigHeight": 7, "smallHeight": 5 }
+    },
+    "nature": {
+      "trees": true,
+      "lamps": true,
+      "parkTrees": 16,
+      "crownColors": ["#2f6b2a", "#3a7a30", "#2a5f2e", "#47803a", "#336b3c"]
+    },
+    "colors": {
+      "ground": "#5f8f4a",
+      "asphalt": "#33363c",
+      "markings": "#e8e8e8",
+      "slabCity": "#b4b6bb",
+      "slabPark": "#6fa65a",
+      "slabIndustry": "#8d8f93",
+      "roofUnit": "#777777",
+      "trunk": "#6b4a2e",
+      "lampPole": "#4a4d55",
+      "lampHead": "#fff1c0"
+    },
+    "palettes": {
+      "center": ["#9fb4c7", "#8aa0b5", "#b8c4cf", "#7f93a6"],
+      "home": ["#e3c9a8", "#d9a79a", "#c8d6a8", "#e8dcc0", "#b7c9d9"],
+      "industry": ["#9a9a96", "#b08968", "#7d8a8f"]
+    },
+    "facade": { "wall": "#e4e4e4", "glass": "#46586f", "glassTop": "#6d86a3", "mullion": "#d0d0d0" }
+  },
+
+  "player": {
+    "walkSpeed": 3.2,
+    "runSpeed": 6.5,
+    "turnRate": 12,
+    "acceleration": 12,
+    "radius": 0.4,
+    "jumpSpeed": 7.2,
+    "gravity": 22,
+    "shirtFromNick": true,
+    "shirtSaturation": 0.6,
+    "shirtLightness": 0.5,
+    "colors": { "shirt": "#3a7bd5", "skin": "#f1c9a0", "pants": "#2b3a67", "shoe": "#222222", "hair": "#3b2a20" },
+    "spawn": { "x": null, "z": null }
+  },
+
+  "camera": {
+    "fov": 62,
+    "near": 0.2,
+    "distance": 6.5,
+    "height": 1.6,
+    "startPitch": 0.35,
+    "minPitch": -0.12,
+    "maxPitch": 1.2,
+    "rotateSpeed": 0.0045,
+    "zoomSmooth": 3,
+    "collisionMargin": 0.3
+  },
+
+  "controls": {
+    "keyboard": true,
+    "joystickSize": 120,
+    "joystickRadius": 55,
+    "joystickIdleX": 100,
+    "joystickIdleFromBottom": 100,
+    "joystickZone": 0.45,
+    "deadzone": 0.05,
+    "runThreshold": 0.85,
+    "jumpSize": 84,
+    "runSize": 68,
+    "vibrateMs": 8
+  },
+
+  "hud": { "showNick": true, "showMoney": true, "showClock": true, "showPause": true },
+
+  "economy": { "startMoney": 5000 },
+  "save": { "autosaveSeconds": 8 },
+
+  "jobs": [],
+  "events": []
+}
